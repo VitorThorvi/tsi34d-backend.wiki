@@ -50,7 +50,7 @@ inscrição dos participantes e oferecer aos organizadores a possibilidade de um
   smartphones (grid do Bootstrap).
 - RNF02 – As senhas deverão ser armazenadas exclusivamente como hash.
 - RNF03 - O sistema deverá ser executável com um único comando via Docker Compose.
-- As listagens deverão ser paginadas em 10 itens por página, mantendo o tempo de resposta das páginas abaixo de 2
+- RNF04 - As listagens deverão ser paginadas em 10 itens por página, mantendo o tempo de resposta das páginas abaixo de 2
   segundos.
 
 ## Requisitos Técnicos
