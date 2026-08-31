@@ -2,11 +2,7 @@
 
 ## Vídeo de Apresentação
 
-[//]: # (> **TODO:** link do YouTube. Regras: todos os integrantes aparecem na webcam e)
-
-[//]: # (> falam; ~5 min; seguir a ordem dos itens da planilha de notas; conferir o áudio)
-
-[//]: # (> de cada integrante.)
+[Entrega 01 - Apresentaçao do tema, descrição do sistema, RF e RNF.](https://www.youtube.com/watch?v=nh2qt3WliEw)
 
 ## Tema do Sistema
 
