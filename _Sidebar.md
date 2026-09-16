@@ -5,7 +5,7 @@
 **Entregas**
 
 1. [Descrição do Projeto](Descrição-do-Projeto)
-2. Diagramas de Atividades
+2. [Diagramas de Atividades](Diagramas-de-Atividades)
 3. Modelo do Banco de Dados
 
 **Sistema**

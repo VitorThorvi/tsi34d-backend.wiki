@@ -3,7 +3,7 @@ TSI34D - BACKEND
 ## Entregas
 
 * **1.** [Descrição do Projeto](Descrição-do-Projeto): Tema, Descrição, RF e RNF
-* **2.** Diagramas de Atividades _(em breve)_
+* **2.** [Diagramas de Atividades](Diagramas-de-Atividades)
 * **3.** Modelo do Banco de Dados _(em breve)_
 * **4.1.** Autenticação e Área Restrita _(em breve)_
 * **4.2.** CRUD _(em breve)_
