@@ -39,6 +39,10 @@ inscrição dos participantes e oferecer aos organizadores a possibilidade de um
   data, local e número de vagas.
 - RF05 - O sistema deverá permitir que o participante se inscreva em um evento.
 - RF06 - O sistema deverá impedir mais de uma inscrição do mesmo participante no mesmo evento.
+- RF07 - O sistema deverá permitir que o administrador anexe arquivos a um evento (cartaz em imagem ou programação em
+  PDF) e remova anexos existentes.
+- RF08 - O sistema deverá permitir que o participante cancele sua inscrição em um evento.
+- RF09 - O sistema deverá permitir que o participante visualize a lista das suas inscrições.
 
 ## Requisitos Não Funcionais
 
