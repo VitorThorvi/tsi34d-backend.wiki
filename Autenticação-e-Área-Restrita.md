@@ -31,8 +31,7 @@ quem está logado sem perfil de administrador.
 
 ## Pull Request
 
-- PR principal (avaliada): `epic/auth → main`, a abrir após a conclusão das PRs
-  internas.
+- PR principal (avaliada): [#8 [E4.1] feat: Autenticação: área administrativa e área do usuário](https://github.com/VitorThorvi/tsi34d-backend/pull/8) (`epic/auth → main`).
 - PRs internas, na ordem em que foram mescladas em `epic/auth`:
   1. [#3 feat: Login e logout](https://github.com/VitorThorvi/tsi34d-backend/pull/3)
   2. [#4 feat: Área do usuário autenticado](https://github.com/VitorThorvi/tsi34d-backend/pull/4)
@@ -58,7 +57,7 @@ Comandos: `./run test tests/Unit`, `./run test tests/Integration`,
 
 ## Vídeo
 
-Link do YouTube: a publicar.
+[Entrega 4.1 - Autenticação e Área Restrita](https://www.youtube.com/watch?v=BhBYBMXadL0)
 
 ## Uso de Inteligência Artificial
 
