@@ -10,10 +10,14 @@
 
 **Sistema**
 
-4.1. Autenticação
+4.1. [Autenticação e Área Restrita](Autenticação-e-Área-Restrita)
 4.2. CRUD
 4.3. Galeria 1xN
 4.4. NxN com Ajax
+
+**Sistema: instalação**
+
+[Instalação e Acesso](Instalação-e-Acesso)
 
 **Equipe**
 
