@@ -19,28 +19,48 @@ cd tsi34d-backend
 ```bash
 cp .env.example .env
 ./run composer install
-./run up -d
+./run up -d --build
 ```
 
 Aplicação em <http://localhost>.
 
-## Populate
+O `--build` reconstrói a imagem do PHP com o fuso `America/Sao_Paulo`. A data dos
+Eventos é validada nesse fuso. Quem já rodou o projeto antes da Entrega 4.2 precisa
+dele uma vez.
 
-Recria as tabelas a partir de `database/schema.sql` e cria os dois usuários abaixo:
+## Populate
 
 ```bash
 ./run db:populate
 ```
 
+Recria as tabelas a partir de `database/schema.sql` e cria:
+
+- os cinco usuários abaixo
+- 16 Eventos, cadastrados pelo Administrador, com datas a partir de 14 dias depois de hoje
+- 14 Inscrições, em seis Eventos.
+
 ## Dados de acesso
 
-| Perfil | E-mail | Senha |
-|---|---|---|
-| Administrador | admin@example.com | 123456 |
-| Participante | user@example.com | 123456 |
+Senha de todos: `123456`.
 
-Áreas: `/dashboard` (qualquer usuário autenticado) e `/admin` (somente
-administrador).
+| Perfil | Nome | E-mail |
+|---|---|---|
+| Administrador | Administrador | admin@example.com |
+| Participante | Usuário | user@example.com |
+| Participante | Mariana Souza | mariana@example.com |
+| Participante | Carlos Pereira | carlos@example.com |
+| Participante | Fernanda Lima | fernanda@example.com |
+
+Áreas: `/dashboard` (qualquer usuário autenticado), `/admin` e `/admin/events`
+(somente administrador).
+
+## Dados de demonstração de Eventos
+
+- 16 Eventos, 5 por página: 4 páginas
+- Evento 1 ("Semana Acadêmica de Informática 2026"): 3 vagas e 3 Inscrições. Não aceita menos de 3 vagas
+- Eventos com Inscrições, que não podem ser removidos: 1, 2, 3, 4, 6 e 9
+- Eventos sem Inscrições, que podem ser removidos: 5, 7, 8 e 10 a 16.
 
 ## Testes
 
