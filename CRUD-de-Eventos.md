@@ -64,7 +64,7 @@ De acesso:
 
 ## Vídeo
 
-Link adicionado após a gravação.
+[Entrega 4.2 - CRUD de Eventos](https://www.youtube.com/watch?v=QbfkOb56RA4)
 
 ## Instalação e acesso
 
