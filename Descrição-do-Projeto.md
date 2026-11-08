@@ -1,5 +1,7 @@
 # Entrega 1: Tema, Descrição do Sistema, RF e RNF
 
+Retificado em 08/11/2026: o Anexo de um Evento passa a ser apenas imagem (JPG ou PNG, até 2 MB); PDF foi retirado (RF07).
+
 ## Vídeo de Apresentação
 
 [Entrega 01 - Apresentaçao do tema, descrição do sistema, RF e RNF.](https://www.youtube.com/watch?v=nh2qt3WliEw)
@@ -39,8 +41,8 @@ inscrição dos participantes e oferecer aos organizadores a possibilidade de um
   data, local e número de vagas.
 - RF05 - O sistema deverá permitir que o participante se inscreva em um evento.
 - RF06 - O sistema deverá impedir mais de uma inscrição do mesmo participante no mesmo evento.
-- RF07 - O sistema deverá permitir que o administrador anexe arquivos a um evento (cartaz em imagem ou programação em
-  PDF) e remova anexos existentes.
+- RF07 - O sistema deverá permitir que o administrador anexe arquivos a um evento (imagens JPG ou PNG, como o cartaz,
+  com até 2 MB) e remova anexos existentes.
 - RF08 - O sistema deverá permitir que o participante cancele sua inscrição em um evento.
 - RF09 - O sistema deverá permitir que o participante visualize a lista das suas inscrições.
 

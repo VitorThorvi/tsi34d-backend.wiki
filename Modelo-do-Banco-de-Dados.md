@@ -1,5 +1,7 @@
 # Entrega 3: Modelo do Banco de Dados
 
+Retificado em 08/11/2026: o Anexo guarda apenas imagens (JPG ou PNG); PDF foi retirado de `event_files`.
+
 ## Apresentação
 
 Será apresentada ao vivo em aula.
@@ -71,10 +73,10 @@ Diagrama no dbdiagram.io: [dbdiagram.io/d/eventos-do-campus](https://dbdiagram.i
 - remover: `DELETE` recusado com Inscrições (RESTRICT) e propagado aos Anexos (CASCADE)
 - `events.user_id`: Administrador que cadastrou o Evento.
 
-### Galeria de imagens e arquivos (relação 1xN)
+### Galeria de imagens (relação 1xN)
 
-- `event_files.event_id` → `events.id`: um Evento, vários Anexos (cartaz em JPG ou PNG, programação em PDF)
-- `path`: arquivo em `public/assets/uploads/events/{event_id}/`; `name`: nome original; `mime_type`: tipo aceito no upload
+- `event_files.event_id` → `events.id`: um Evento, vários Anexos (imagens JPG ou PNG, como o cartaz)
+- `path`: arquivo em `public/assets/uploads/events/{event_id}/`; `name`: nome original; `mime_type`: `image/jpeg` ou `image/png`, verificado pelo conteúdo no upload
 - chave estrangeira recusa Anexo de Evento inexistente
 - `ON DELETE CASCADE`: remover o Evento apaga os Anexos no banco; a aplicação apaga os arquivos do disco.
 

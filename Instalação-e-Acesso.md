@@ -24,6 +24,12 @@ cp .env.example .env
 
 Aplicação em <http://localhost>.
 
+No Linux, dê permissão à pasta de uploads uma vez, para o envio de Anexos funcionar:
+
+```bash
+sudo chown www-data:www-data public/assets/uploads
+```
+
 O `--build` reconstrói a imagem do PHP com o fuso `America/Sao_Paulo`. A data dos
 Eventos é validada nesse fuso. Quem já rodou o projeto antes da Entrega 4.2 precisa
 dele uma vez.
