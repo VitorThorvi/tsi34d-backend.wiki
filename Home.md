@@ -7,7 +7,7 @@ TSI34D - BACKEND
 * **3.** [Modelo do Banco de Dados](Modelo-do-Banco-de-Dados)
 * **4.1.** [Autenticação e Área Restrita](Autenticação-e-Área-Restrita)
 * **4.2.** [CRUD de Eventos](CRUD-de-Eventos)
-* **4.3.** Galeria de Imagens/Arquivos (Relação 1xN) _(em breve)_
+* **4.3.** [Anexos de Eventos](Anexos-de-Eventos)
 * **4.4.** Relação NxN com Ajax _(em breve)_
 
 ## Instalação
