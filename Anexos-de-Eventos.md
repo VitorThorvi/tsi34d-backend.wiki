@@ -70,9 +70,7 @@ A aplicação apaga o disco depois do `DELETE`, para não perder arquivos se o b
 
 ## Vídeo
 
-Link adicionado depois da gravação.
-
-<!-- PREENCHER: link do vídeo da Entrega 4.3, no formato [Entrega 4.3 - Anexos de Eventos](URL) -->
+[Entrega 4.3 - Anexos de Eventos](https://www.youtube.com/watch?v=fMhsadErQdk)
 
 ## Instalação e acesso
 
