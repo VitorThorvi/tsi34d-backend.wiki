@@ -62,7 +62,7 @@ A aplicação apaga o disco depois do `DELETE`, para não perder arquivos se o b
 
 ## Pull Request
 
-- PR principal (avaliada): branch [`epic/anexos-eventos`](https://github.com/VitorThorvi/tsi34d-backend/tree/epic/anexos-eventos); link da PR adicionado quando ela for aberta <!-- PREENCHER: link da PR final (epic/anexos-eventos → main), no formato [#N [E4.3] feat: Anexos de Eventos (relação 1xN)](URL) -->
+- PR principal (avaliada): [#21 [E4.3] feat: Anexos de Eventos (relação 1xN)](https://github.com/VitorThorvi/tsi34d-backend/pull/21) (`epic/anexos-eventos → main`).
 - PRs internas, na ordem em que foram mescladas em `epic/anexos-eventos`:
   1. `feature/event-files-model`: tabela, model `EventFile`, relações e cascata no disco ([#18](https://github.com/VitorThorvi/tsi34d-backend/pull/18))
   2. `feature/event-files-upload`: service `EventFileUpload`, validações e fixtures ([#19](https://github.com/VitorThorvi/tsi34d-backend/pull/19))
